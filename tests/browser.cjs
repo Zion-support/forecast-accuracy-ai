@@ -22,7 +22,13 @@ async function main(){
     await page.route('**/*',route=>route.request().url().startsWith(site)?route.continue():route.abort());
     page.on('request',request=>traffic.push(request.url()));
     assert.equal((await page.goto(site+file+'#accuracy-example')).status(),200);
+    // WHATWG HTML's "scroll to the fragment" algorithm focuses the indicated
+    // focusable element and sets the sequential focus navigation starting point.
+    // https://html.spec.whatwg.org/multipage/browsing-the-web.html#scroll-to-the-fragment
+    // Keep both observations native: do not call focus() on this heading.
     await page.locator('#accuracy-example:focus').waitFor();
+    const fragmentFocus=await page.evaluate(()=>document.activeElement.id);
+    assert.equal(fragmentFocus,'accuracy-example');
     assert.equal(await page.locator('html').getAttribute('lang'),lang);
     assert.equal(await page.locator('link[rel=canonical]').getAttribute('href'),publicBase+file);
     assert.deepEqual(await page.locator('table tbody tr').evaluateAll(rows=>rows.map(row=>Array.from(row.querySelectorAll('td'),cell=>cell.textContent))),[['100','80','+20'],['120','140','−20']]);
@@ -43,7 +49,11 @@ async function main(){
     assert.equal(await page.locator('#directory-return').getAttribute('href'),'https://ziontechgroup.com/zion-app-network/directory-'+dir+'.html');
     assert.equal(await page.locator('#directory-return').getAttribute('hreflang'),lang);
     await page.keyboard.press('Tab');
+    // Fragment navigation starts forward Tab at the heading, not at top-of-page.
+    // The language selector precedes the heading in document order.
     await page.locator('#directory-return:focus').waitFor();
+    const firstTabFocus=await page.evaluate(()=>document.activeElement.id);
+    assert.equal(firstTabFocus,'directory-return');
     await page.keyboard.press('Tab');
     await page.locator('#original-overview summary:focus').waitFor();
     await page.keyboard.press('Space');
@@ -53,7 +63,7 @@ async function main(){
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth <= document.documentElement.clientWidth),true);
     assert.deepEqual(traffic,[site+file]);
     await page.close();
-    console.log(lang+' '+width+'px: forecast fragment and Tab/Space, locale and directory paths, 12 legacy hrefs, no interaction requests');
+    console.log(lang+' '+width+'px: native '+fragmentFocus+' -> Tab '+firstTabFocus+' -> Tab/Space, locale and directory paths, 12 legacy hrefs, no interaction requests');
    }
   }
  }finally{await browser.close();server.close();}
