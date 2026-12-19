@@ -34,3 +34,10 @@ CROs, RevOps and finance partners who sign the number.
 
 ---
 © 2026 Zion Tech Group · https://ziontechgroup.com/
+
+
+## Public measurement example
+
+The [fictional example](https://ziontechgroup.com/forecast-accuracy-ai/#accuracy-example) illustrates why signed errors may cancel even when predictions miss both periods. It does not generate a forecast, run AI or accept input. The existing English resource overview and its links are preserved. Native pages: `./`, `index-pt-br.html`, `index-es.html`, `index-fr.html`, `index-de.html`.
+
+Regenerate with `node scripts/build.mjs`; verify exact output with `node scripts/build.mjs --check`. Chromium CI checks the table, mobile/desktop layout and keyboard navigation.
