@@ -13,7 +13,9 @@
     "check": "A zero mean signed error here hides misses in both weeks. Review both metrics over a longer window before judging the forecast.",
     "back": "Back to the app directory",
     "overview": "Existing product overview in English",
-    "picker": "Languages"
+    "picker": "Languages",
+    "pilotIntro": "Comparing pilot results?",
+    "pilotLink": "See why both approaches should be tested on the same cases"
   },
   "pt-br": {
     "title": "Quando os erros de previsão se anulam",
@@ -29,7 +31,9 @@
     "check": "Neste exemplo, um erro médio com sinal igual a zero esconde erros nas duas semanas. Examine as duas métricas em um período maior antes de avaliar a previsão.",
     "back": "Voltar ao diretório de apps",
     "overview": "Apresentação original em inglês",
-    "picker": "Idiomas"
+    "picker": "Idiomas",
+    "pilotIntro": "Vai comparar resultados de um piloto?",
+    "pilotLink": "Veja por que as duas abordagens devem usar os mesmos casos de teste"
   },
   "es": {
     "title": "Cuando los errores de previsión se compensan",
@@ -45,7 +49,9 @@
     "check": "En este ejemplo, un error medio con signo igual a cero oculta errores en ambas semanas. Revisa las dos métricas durante un periodo más largo antes de evaluar la previsión.",
     "back": "Volver al directorio de aplicaciones",
     "overview": "Presentación original en inglés",
-    "picker": "Idiomas"
+    "picker": "Idiomas",
+    "pilotIntro": "¿Vas a comparar resultados de un piloto?",
+    "pilotLink": "Consulta por qué conviene probar ambos métodos con los mismos casos"
   },
   "fr": {
     "title": "Quand les erreurs de prévision se compensent",
@@ -61,7 +67,9 @@
     "check": "Dans cet exemple, une erreur signée moyenne nulle masque des écarts les deux semaines. Examinez les deux mesures sur une période plus longue avant d’évaluer la prévision.",
     "back": "Revenir à l’annuaire des applications",
     "overview": "Présentation d’origine en anglais",
-    "picker": "Langues"
+    "picker": "Langues",
+    "pilotIntro": "Vous comparez les résultats d’un pilote&nbsp;?",
+    "pilotLink": "Voyez pourquoi il faut tester les deux méthodes sur les mêmes cas"
   },
   "de": {
     "title": "Wenn sich Prognosefehler ausgleichen",
@@ -77,6 +85,8 @@
     "check": "In diesem Beispiel verdeckt ein mittlerer Fehler mit Vorzeichen von null die Abweichungen in beiden Wochen. Prüfen Sie beide Kennzahlen über einen längeren Zeitraum, bevor Sie die Prognose bewerten.",
     "back": "Zurück zum App-Verzeichnis",
     "overview": "Ursprüngliche Produktübersicht auf Englisch",
-    "picker": "Sprachen"
+    "picker": "Sprachen",
+    "pilotIntro": "Vergleichen Sie die Ergebnisse eines Piloten?",
+    "pilotLink": "Lesen Sie, warum beide Ansätze an denselben Fällen getestet werden sollten"
   }
 }

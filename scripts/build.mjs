@@ -5,12 +5,13 @@ const text=JSON.parse(read('scripts/locales.json'));
 const legacy=read('scripts/original-overview.html').trim();
 const css=read('scripts/style.css').trim();
 const base='https://ziontechgroup.com/forecast-accuracy-ai/';
+const pilotBase='https://ziontechgroup.com/zion-app-network/app-to-pilot-paths-2026';
 const names={en:'English','pt-br':'Português (Brasil)',es:'Español',fr:'Français',de:'Deutsch'};
 const lang=k=>k==='pt-br'?'pt-BR':k;
 const filename=k=>k==='en'?'index.html':`index-${k}.html`;
 const route=k=>k==='en'?'':filename(k);
 for(const [k,arr] of Object.entries(text)){
- const {title,intro,caption,period,forecast,actual,err,a,b,note,check,back,overview,picker}=arr;
+ const {title,intro,caption,period,forecast,actual,err,a,b,note,check,back,overview,picker,pilotIntro,pilotLink}=arr;
  const html=`<!doctype html>
 <html lang="${lang(k)}">
 <head>
@@ -39,6 +40,7 @@ ${Object.keys(names).map(l=>`<link rel="alternate" hreflang="${lang(l)}" href="$
 <p id="worked-metrics">${note}</p>
 <p id="interpretation">${check}</p>
 <p><a id="directory-return" href="https://ziontechgroup.com/zion-app-network/directory-${k==='pt-br'?'pt':k}.html" hreflang="${lang(k)}">${back}</a></p>
+<p>${pilotIntro} <a id="pilot-comparison" href="${pilotBase+(k==='en'?'':'-'+k)}.html#pilot-case-mix" hreflang="${lang(k)}">${pilotLink}</a>.</p>
 </section>
 <details id="original-overview"${k==='en'?' open':''}><summary>${overview}</summary>
 <div lang="en">${legacy}</div>

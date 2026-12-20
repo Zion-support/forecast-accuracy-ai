@@ -54,6 +54,13 @@ async function main(){
     await page.locator('#directory-return:focus').waitFor();
     const firstTabFocus=await page.evaluate(()=>document.activeElement.id);
     assert.equal(firstTabFocus,'directory-return');
+    const comparison=page.locator('#pilot-comparison');
+    const suffix=lang==='en'?'':'-'+lang.toLowerCase();
+    assert.equal(await comparison.getAttribute('href'),'https://ziontechgroup.com/zion-app-network/app-to-pilot-paths-2026'+suffix+'.html#pilot-case-mix');
+    assert.equal(await comparison.getAttribute('hreflang'),lang);
+    assert.ok((await comparison.innerText()).trim());
+    await page.keyboard.press('Tab');
+    await page.locator('#pilot-comparison:focus').waitFor();
     await page.keyboard.press('Tab');
     await page.locator('#original-overview summary:focus').waitFor();
     await page.keyboard.press('Space');
@@ -63,7 +70,7 @@ async function main(){
     assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth <= document.documentElement.clientWidth),true);
     assert.deepEqual(traffic,[site+file]);
     await page.close();
-    console.log(lang+' '+width+'px: native '+fragmentFocus+' -> Tab '+firstTabFocus+' -> Tab/Space, locale and directory paths, 12 legacy hrefs, no interaction requests');
+    console.log(lang+' '+width+'px: native '+fragmentFocus+' -> Tab '+firstTabFocus+' -> Tab pilot-comparison -> Tab/Space, locale and directory paths, 12 legacy hrefs, no interaction requests');
    }
   }
  }finally{await browser.close();server.close();}
