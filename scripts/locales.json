@@ -15,7 +15,9 @@
     "overview": "Existing product overview in English",
     "picker": "Languages",
     "pilotIntro": "Comparing pilot results?",
-    "pilotLink": "See why both approaches should be tested on the same cases"
+    "pilotLink": "See why both approaches should be tested on the same cases",
+    "discoveryLink": "Start free online AI &amp; IT Discovery",
+    "discoveryNote": "For planning a separate forecast measurement workflow. This example sends no data and does not assess people or produce a forecast."
   },
   "pt-br": {
     "title": "Quando os erros de previsão se anulam",
@@ -33,7 +35,9 @@
     "overview": "Apresentação original em inglês",
     "picker": "Idiomas",
     "pilotIntro": "Vai comparar resultados de um piloto?",
-    "pilotLink": "Veja por que as duas abordagens devem usar os mesmos casos de teste"
+    "pilotLink": "Veja por que as duas abordagens devem usar os mesmos casos de teste",
+    "discoveryLink": "Iniciar Discovery online e gratuito de IA e TI",
+    "discoveryNote": "Para planejar um fluxo separado de medição de previsões. Este exemplo não envia dados, não avalia pessoas nem produz previsões."
   },
   "es": {
     "title": "Cuando los errores de previsión se compensan",
@@ -51,7 +55,9 @@
     "overview": "Presentación original en inglés",
     "picker": "Idiomas",
     "pilotIntro": "¿Vas a comparar resultados de un piloto?",
-    "pilotLink": "Consulta por qué conviene probar ambos métodos con los mismos casos"
+    "pilotLink": "Consulta por qué conviene probar ambos métodos con los mismos casos",
+    "discoveryLink": "Iniciar Discovery de IA y TI gratuito y en línea",
+    "discoveryNote": "Para planificar un flujo independiente de medición de previsiones. Este ejemplo no envía datos, no evalúa personas ni genera previsiones."
   },
   "fr": {
     "title": "Quand les erreurs de prévision se compensent",
@@ -69,7 +75,9 @@
     "overview": "Présentation d’origine en anglais",
     "picker": "Langues",
     "pilotIntro": "Vous comparez les résultats d’un pilote&nbsp;?",
-    "pilotLink": "Voyez pourquoi il faut tester les deux méthodes sur les mêmes cas"
+    "pilotLink": "Voyez pourquoi il faut tester les deux méthodes sur les mêmes cas",
+    "discoveryLink": "Démarrer le Discovery IA et informatique gratuit en ligne",
+    "discoveryNote": "Pour planifier un processus distinct de mesure des prévisions. Cet exemple ne transmet aucune donnée, n’évalue aucune personne et ne produit aucune prévision."
   },
   "de": {
     "title": "Wenn sich Prognosefehler ausgleichen",
@@ -87,6 +95,8 @@
     "overview": "Ursprüngliche Produktübersicht auf Englisch",
     "picker": "Sprachen",
     "pilotIntro": "Vergleichen Sie die Ergebnisse eines Piloten?",
-    "pilotLink": "Lesen Sie, warum beide Ansätze an denselben Fällen getestet werden sollten"
+    "pilotLink": "Lesen Sie, warum beide Ansätze an denselben Fällen getestet werden sollten",
+    "discoveryLink": "Kostenlosen Online-Discovery für KI und IT starten",
+    "discoveryNote": "Zur Planung eines separaten Ablaufs zur Messung von Prognosen. Dieses Beispiel überträgt keine Daten, bewertet keine Personen und erstellt keine Prognosen."
   }
 }

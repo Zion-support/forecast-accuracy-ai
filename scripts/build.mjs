@@ -11,7 +11,7 @@ const lang=k=>k==='pt-br'?'pt-BR':k;
 const filename=k=>k==='en'?'index.html':`index-${k}.html`;
 const route=k=>k==='en'?'':filename(k);
 for(const [k,arr] of Object.entries(text)){
- const {title,intro,caption,period,forecast,actual,err,a,b,note,check,back,overview,picker,pilotIntro,pilotLink}=arr;
+ const {title,intro,caption,period,forecast,actual,err,a,b,note,check,back,overview,picker,pilotIntro,pilotLink,discoveryLink,discoveryNote}=arr;
  const html=`<!doctype html>
 <html lang="${lang(k)}">
 <head>
@@ -41,6 +41,7 @@ ${Object.keys(names).map(l=>`<link rel="alternate" hreflang="${lang(l)}" href="$
 <p id="interpretation">${check}</p>
 <p><a id="directory-return" href="https://ziontechgroup.com/zion-app-network/directory-${k==='pt-br'?'pt':k}.html" hreflang="${lang(k)}">${back}</a></p>
 <p>${pilotIntro} <a id="pilot-comparison" href="${pilotBase+(k==='en'?'':'-'+k)}.html#pilot-case-mix" hreflang="${lang(k)}">${pilotLink}</a>.</p>
+<p id="discovery-handoff"><a id="free-discovery" href="https://ziontechgroup.com/${k==='pt-br'?'pt':k}/discovery/#dq" lang="${lang(k)}" hreflang="${lang(k)}">${discoveryLink}</a>. ${discoveryNote}</p>
 </section>
 <details id="original-overview"${k==='en'?' open':''}><summary>${overview}</summary>
 <div lang="en">${legacy}</div>
