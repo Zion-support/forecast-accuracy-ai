@@ -1,28 +1,24 @@
 # Forecast Accuracy AI — Zion Tech Group
 
-AI forecast accuracy — rep bias detection, commit confidence and scenario modeling for revenue teams — part of the **Zion App Network**.
+A static fictional aggregate forecast measurement example, part of the **Zion App Network**.
 
 - 🌐 Live app: https://ziontechgroup.com/forecast-accuracy-ai/
 - 💼 Plans & pricing: https://ziontechgroup.com/en/plans/
-- 📞 Discovery call: https://ziontechgroup.com/discovery/
+- 🧭 Free online AI & IT Discovery: https://ziontechgroup.com/en/discovery/#dq
 - 🧰 All tools: https://ziontechgroup.com/tools/
 - 🕸️ Network hub: https://ziontechgroup.com/zion-app-network/ · [GitHub](https://github.com/Zion-support/zion-app-network)
 
-## What it does
+## What the example shows
 
-Forecast Accuracy AI learns each rep's and team's historical bias, scores every commit for confidence, and models best/worst-case scenarios — turning forecast calls from opinion into evidence.
+Two fictional weeks illustrate why signed forecast errors can cancel: week 1 forecast 100, actual 80, signed error +20; week 2 forecast 120, actual 140, signed error −20. Mean signed error is 0 orders; mean absolute error is 20 orders. Both metrics should be reviewed over a longer window.
 
-## Key features
+The guide is static planning material for aggregate order-count measurement. It does not generate forecasts, run AI, assess individuals, score commitments, simulate scenarios, access data, or generate reports.
 
-- **Bias profiles** — per-rep over/under-call patterns learned automatically.
-- **Commit confidence** — probability bands on every category.
-- **Scenario modeling** — slippage and pull-in simulations.
-- **Weekly delta report** — what changed and why.
-- **Board-ready output** — one-click forecast summaries.
+## Native online Discovery
 
-## Who it's for
+The separate free Discovery can help plan a forecast measurement workflow. The static example does not send data or launch a workflow.
 
-CROs, RevOps and finance partners who sign the number.
+[English](https://ziontechgroup.com/en/discovery/#dq) · [Português (Brasil)](https://ziontechgroup.com/pt/discovery/#dq) · [Español](https://ziontechgroup.com/es/discovery/#dq) · [Français](https://ziontechgroup.com/fr/discovery/#dq) · [Deutsch](https://ziontechgroup.com/de/discovery/#dq)
 
 ## Zion App Network (related apps)
 
@@ -38,6 +34,6 @@ CROs, RevOps and finance partners who sign the number.
 
 ## Public measurement example
 
-The [fictional example](https://ziontechgroup.com/forecast-accuracy-ai/#accuracy-example) illustrates why signed errors may cancel even when predictions miss both periods. It does not generate a forecast, run AI or accept input. The existing English resource overview and its links are preserved. Native pages: `./`, `index-pt-br.html`, `index-es.html`, `index-fr.html`, `index-de.html`.
+The [fictional example](https://ziontechgroup.com/forecast-accuracy-ai/#accuracy-example) illustrates why signed errors may cancel even when predictions miss both periods. It does not generate a forecast, run AI or accept input. The English resource overview is retained with factual scope and the two English Discovery links corrected. Native pages: `./`, `index-pt-br.html`, `index-es.html`, `index-fr.html`, `index-de.html`.
 
 Regenerate with `node scripts/build.mjs`; verify exact output with `node scripts/build.mjs --check`. Chromium CI checks the table, mobile/desktop layout and keyboard navigation.
